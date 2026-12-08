@@ -23,4 +23,6 @@
 
 - `npm run build`: 통과
 - `npm run lint`: 실행 환경의 Application Control 정책이 Oxlint 네이티브 실행 파일을 차단해 완료하지 못함
-- Netlify / GitHub Pages: 아직 배포하지 않음
+- GitHub Pages: https://hunhoonhun.github.io/26-w09-diary/ (화면 배포 확인)
+- Netlify: 아직 배포하지 않음
+- Supabase 환경변수가 배포 환경에 설정되지 않아 실제 데이터 저장·동기화는 미검증입니다. 페이지에서는 설정 안내가 표시될 수 있습니다.
